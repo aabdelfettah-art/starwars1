@@ -1,0 +1,76 @@
+body {
+  background-image: url('Images/moon-3568836_1280.jpg');
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding: 20px;
+  color:white;
+}
+@font-face {
+    font-family:m1;
+    src: url('Polices/The Voice Font.ttf') format('truetype');
+}
+@font-face {
+    font-family:m2;
+    src: url('Polices/Cinzel-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+    font-family:m3;
+    src: url('Polices/Rocket Thunder Script.ttf') format('truetype');
+}
+h1{
+text-align:center;
+font-family:m1;
+font-size:50px;
+text-decoration:underline;
+}
+button {
+  background-color: #3498db;
+  color: #fff;
+  font-size: 18px;
+  padding: 15px 30px;
+border:white solid 2px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  outline: none;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+    margin: 0 auto;
+}
+
+button:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+form{
+  margin-left: 100px;
+  margin-right: 100px;
+  }
+legend{
+  font-family:m2;
+  text-align:center;
+  }
+p{
+font-family:m3;
+}
+fieldset{
+border:white solid 2px;
+margin:10px;
+}
+.a{
+font-family:sans-serif;
+cursor:pointer;
+opacity:0;
+transition:all 2s ease;
+}
+.a:hover{
+opacity:1;
+}

@@ -1,0 +1,338 @@
+body {
+  background-image: url('Images/pexels-visit-greenland-108649-360912.jpg');
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+@font-face {
+    font-family: st;
+    src: url('Polices/Pricedown Bl.otf') format('truetype');
+}
+
+@font-face {
+    font-family: st2;
+    src: url('Polices/OLDENGL.TTF') format('truetype');
+}
+
+@font-face {
+    font-family: st1;
+    src: url('Polices/EduAUVICWANTGuides[wght].ttf') format('truetype');
+}
+
+header {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+}
+
+.logo {
+  width: 150px;
+}
+
+h1 {
+  font-family: st;
+  color: #D4AF37;
+  font-size: 50px;
+  padding: 0;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: text-shadow 0.5s ease;
+  margin: 20px;
+}
+
+h1:hover {
+  text-shadow: 2px 2px 5px rgba(222, 200, 200, 1);
+}
+
+h2 {
+  font-family: st2;
+  color: #0D0D0D;
+  font-size: 20px;
+  transition: font-size 1s ease-in-out;
+}
+
+.image {
+  width: 250px;
+  height: 150px;
+}
+
+#first {
+  transition: all 1s ease;
+}
+
+.intro {
+  transition: font-size 1s ease-in-out;
+}
+
+p{
+color:black;
+}
+
+.intro, .fact, .treme-pargraphe, .queme-pargraphe, .dernier-pargraphe {
+  font-family: st1;
+  font-weight: bold;
+}
+
+.element1, .element3, .element5 {
+  grid-template-columns: 6fr 1fr;
+}
+
+.element4, .element2 {
+  grid-template-columns: 1fr 6fr;
+}
+
+.element1, .element2, .element3, .element4, .element5 {
+  margin: 10px;
+  display: grid;
+  gap: 10px;
+  border: 2px solid red;
+  cursor: crosshair;
+    overflow: hidden;
+}
+
+.element1 {
+background-color: #FFF5EE;
+  max-height: 200px;
+  transition: max-height 1s ease-in-out;
+}
+
+.element2 {
+background-color: #FFDEAD;
+}
+
+.element3 {
+background-color: #F4A460;
+}
+
+.element4 {
+background-color: #D2691E;
+
+}
+.element5 {
+background-color: #8B4513;
+}
+
+footer ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 10px;
+  padding: 10px;
+  gap: 30px;
+}
+
+footer ul li {
+  margin: 0 15px;
+  border: 4px solid #fff;
+  border-radius: 10px;
+  width: 160px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: st;
+  font-weight: bold;
+  transition: all 0.5s ease;
+}
+
+footer ul li a {
+  color: black;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+footer ul li:hover {
+  transform: scale(1.2);
+}
+
+footer ul li:nth-child(1) {
+  background-color: #D9F3E4; 
+}
+
+footer ul li:nth-child(2) {
+  background-color:#B3E2D1; 
+}
+
+footer ul li:nth-child(3) {
+  background-color: #8DCBBF; 
+}
+
+footer ul li:nth-child(4) {
+  background-color: #669F9A;
+}
+
+footer ul li:nth-child(5) {
+  background-color: #4C7C7C; 
+}
+
+footer ul li:nth-child(6) {
+  background-color: #3A5959;
+}
+
+footer ul li:nth-child(7) {
+  background-color: #2D4343; 
+}
+.element1:hover {
+  max-height: 300px;
+}
+
+.element1:hover p {
+  font-size: 25px;
+}
+
+.element1:hover h2 {
+  font-size: 28px;
+}
+
+.element1:hover img {
+  height: 180px;
+  width: auto;
+}
+
+.element2 {
+  position: relative;
+}
+
+.element2::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #ff6347;
+  transition: transform 0.6s ease;
+  z-index: -1;
+}
+
+.element2:hover::before {
+  transform: translateX(100%);
+}
+
+.element2 h2, .element2 p {
+  position: relative;
+  z-index: 1;
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.element2:hover h2, .element2:hover p {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.element3 {
+  transition: all 0.5s ease;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.element3::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #F1D1D1;
+  z-index: -1;
+  transition: transform 0.5s ease;
+  transform: translateX(-100%);
+}
+
+.element3:hover::before {
+  transform: translateX(0);
+}
+
+.element3:hover {
+  background-color: #808080;
+  filter: blur(0px);
+}
+
+.element3 h2, .element3 p {
+  transition: color 0.5s ease;
+}
+
+.element3:hover h2, .element3:hover p {
+  color: #fff;
+}
+
+.element4 {
+  transition: all 0.5s ease;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.element4::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background:#E08D8D;
+  z-index: -1;
+  transition: transform 0.5s ease;
+  transform: scaleX(0);
+}
+
+.element4:hover::before {
+  transform: scaleX(1);
+}
+
+.element4:hover {
+  background-color: #707070;
+  filter: blur(0px);
+}
+
+.element4 h2, .element4 p {
+  transition: color 0.5s ease;
+}
+
+.element4:hover h2, .element4:hover p {
+  color: #fff;
+}
+
+.element5 {
+  transition: all 0.5s ease;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.element5::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background:#9C4A4A;
+  z-index: -1;
+  transition: transform 0.5s ease;
+  transform: translateX(100%);
+}
+
+.element5:hover::before {
+  transform: translateX(0);
+}
+
+.element5:hover {
+  background-color: #808080;
+  filter: blur(0px);
+}
+
+.element5 h2, .element5 p {
+  transition: color 0.5s ease;
+}
+
+.element5:hover h2, .element5:hover p {
+  color: #fff;
+}
